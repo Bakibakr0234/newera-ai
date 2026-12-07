@@ -27,7 +27,7 @@ button{cursor:pointer}
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<meta name="theme-color" content="#141f4a">
+<meta name="theme-color" content="#060a1f">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Newera">
 <script>
@@ -1116,6 +1116,169 @@ setActive(active);route();
 (async()=>{try{const d=await window.claude?.use('desktop');if(!d||d.fs||!d.install)return;const k=$('#kur');const st=await d.install.state();
   if(st==='available'){k.hidden=false;k.onclick=async()=>{try{await d.install.request();k.textContent='Kuruldu ✓'}catch{k.textContent='Kurulamadı'}}}
   else if(st==='installed'&&d.install.open){k.hidden=false;k.textContent='Uygulamada aç';k.onclick=()=>d.install.open()}}catch{}})();
+}
+</script>
+<style id="dijital">
+/* DİJİTAL TEMA — VOICE: gece yarısı bir veri merkezi; IDEA: logodaki kamera merceğinden görülen piksel evreni
+   PICTURE: ızgaralı derin uzay zemini, neon tayf ışıkları, cam paneller; COLOUR: gece #060a1f, camgöbeği #22d3ee, mor #7c5cff, pembe #ff2d95, turuncu #ff8a1f; TYPE: Montserrat + Inter */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#060a1f;--card:rgba(17,24,62,.62);--ink:#e9edff;--mute:#93a0d6;--line:rgba(130,150,255,.16);--soft:rgba(34,211,238,.10);--navy:#3b2fd9;--sky:#22d3ee;--acc:#ff2d95;--grad:linear-gradient(120deg,#22d3ee 0%,#7c5cff 42%,#ff2d95 75%,#ff8a1f 100%);--glow:0 0 0 1px rgba(124,92,255,.25),0 10px 40px -12px rgba(34,211,238,.35)}
+html{background:#060a1f}
+body{background:
+  radial-gradient(900px 520px at 8% -6%,rgba(34,211,238,.16),transparent 60%),
+  radial-gradient(800px 560px at 105% 30%,rgba(255,45,149,.13),transparent 60%),
+  radial-gradient(700px 500px at 30% 110%,rgba(124,92,255,.16),transparent 60%),#060a1f;background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.55;
+  background-image:linear-gradient(rgba(130,150,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(130,150,255,.07) 1px,transparent 1px);background-size:36px 36px;
+  -webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 30%,transparent 80%);mask-image:radial-gradient(ellipse at 50% 0%,#000 30%,transparent 80%)}
+main,header,nav{position:relative;z-index:1}
+/* başlık */
+.top{background:linear-gradient(180deg,rgba(6,10,31,.2),rgba(6,10,31,.85));backdrop-filter:blur(6px);color:var(--ink);padding:14px 0 16px}
+.top::after{height:2px;box-shadow:0 0 18px 2px rgba(124,92,255,.7)}
+.brand img{filter:drop-shadow(0 0 14px rgba(124,92,255,.55))}
+.brand h1{color:#fff;background:linear-gradient(90deg,#fff 0%,#c9d4ff 60%,#22d3ee 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:1.5px}
+.brand small{color:#22d3ee;text-shadow:0 0 10px rgba(34,211,238,.6)}
+.pix rect{animation:twinkle 3.2s ease-in-out infinite}
+.pix rect:nth-child(2n){animation-delay:.8s}.pix rect:nth-child(3n){animation-delay:1.6s}.pix rect:nth-child(5n){animation-delay:2.3s}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.25}}
+.pill{background:rgba(255,255,255,.05);border-color:rgba(130,150,255,.25);color:var(--ink);box-shadow:none;backdrop-filter:blur(8px)}
+.pill:hover{border-color:#22d3ee;box-shadow:0 0 16px -4px rgba(34,211,238,.6)}
+.dot{box-shadow:0 0 10px #ff2d95}
+/* başlıklar */
+.hello h2{background:linear-gradient(90deg,#fff 0%,#b8c3ff 55%,#22d3ee 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hello h2::after{content:"";display:block;width:56px;height:3px;margin-top:10px;border-radius:3px;background:var(--grad);box-shadow:0 0 12px rgba(255,45,149,.6)}
+.out h3{color:#22d3ee;text-shadow:0 0 12px rgba(34,211,238,.35)}
+/* cam kartlar */
+.card,.tile,.cl,.it,.mc,.txi,.dlok,.fx button,.chat .msg.a{background:var(--card);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.card{box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 20px 50px -30px rgba(0,0,0,.8)}
+.tile{position:relative;overflow:hidden;transition:transform .2s,border-color .2s,box-shadow .2s}
+.tile::before{content:"";position:absolute;inset:0;background:radial-gradient(240px 120px at 0% 0%,rgba(34,211,238,.10),transparent 70%);pointer-events:none}
+.tile:hover{transform:translateY(-3px);border-color:rgba(34,211,238,.55);box-shadow:var(--glow)}
+.tile b{color:#fff}
+.ico{background:rgba(34,211,238,.08);color:#22d3ee;box-shadow:inset 0 0 0 1px rgba(34,211,238,.28)}
+.tile.hot .ico{background:var(--grad);color:#fff;box-shadow:0 0 18px -2px rgba(255,45,149,.55)}
+/* düğmeler */
+.go{background:var(--grad);background-size:160% 100%;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 10px 30px -8px rgba(124,92,255,.8);transition:background-position .4s,box-shadow .2s}
+.go:hover{background-position:100% 0;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 12px 36px -6px rgba(255,45,149,.75)}
+.mini{background:rgba(255,255,255,.04);border-color:var(--line);color:var(--ink)}
+.mini:hover{border-color:rgba(34,211,238,.6)}
+.mini.pri,.chips button[aria-pressed=true],.fx button[aria-pressed=true],.etabs button[aria-selected=true]{background:linear-gradient(120deg,#3b2fd9,#7c5cff);border-color:transparent;color:#fff;box-shadow:0 0 16px -4px rgba(124,92,255,.8)}
+.chips button,.etabs button{background:rgba(255,255,255,.04);border-color:var(--line);color:var(--ink)}
+.back{color:#22d3ee}
+/* alanlar */
+input,textarea,select{background:rgba(3,6,22,.55);border-color:rgba(130,150,255,.2);color:var(--ink)}
+input::placeholder,textarea::placeholder{color:#6a77ad}
+input:focus,textarea:focus,select:focus{border-color:#22d3ee;box-shadow:0 0 0 3px rgba(34,211,238,.15),0 0 18px -6px rgba(34,211,238,.7);outline:none}
+select option{background:#0d1433}
+.ctxnote{background:rgba(34,211,238,.07);border:1px solid rgba(34,211,238,.2)}
+/* video düzenleyici */
+.stage{background:#000;box-shadow:0 0 0 1px rgba(124,92,255,.35),0 20px 60px -20px rgba(124,92,255,.6)}
+.playb{box-shadow:0 0 22px -2px rgba(255,45,149,.7)}
+.clip[aria-pressed=true]{border-color:#22d3ee;box-shadow:0 0 14px -2px rgba(34,211,238,.8)}
+.trk span{background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.18);color:#bfefff}
+/* sohbet */
+.msg.u{background:linear-gradient(120deg,#3b2fd9,#7c5cff);color:#fff}
+/* alt menü */
+.nav{background:rgba(8,12,36,.78);border-top:1px solid rgba(130,150,255,.18);backdrop-filter:blur(16px)}
+.nav button{color:#7f8cc4}
+.nav button[aria-current=page]{color:#fff;text-shadow:0 0 12px rgba(34,211,238,.9)}
+.nav button[aria-current=page] svg{stroke:#22d3ee;filter:drop-shadow(0 0 6px rgba(34,211,238,.8))}
+.cl.on{border-color:#ff2d95;box-shadow:0 0 0 1px #ff2d95,0 0 20px -6px rgba(255,45,149,.8)}
+.ph{color:var(--mute)}
+::selection{background:rgba(124,92,255,.5);color:#fff}
+::-webkit-scrollbar{width:10px;height:8px}::-webkit-scrollbar-thumb{background:rgba(124,92,255,.35);border-radius:8px}
+@media (prefers-reduced-motion:reduce){.pix rect{animation:none}}
+</style>
+<style id="wow">
+/* WOW katmanı — IDEA: kamera merceği bir portala dönüşüyor; pikseller ona akıyor */
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+body::after{content:"";position:fixed;inset:-20%;z-index:0;pointer-events:none;opacity:.55;filter:blur(60px);
+  background:radial-gradient(30% 25% at 20% 30%,rgba(34,211,238,.35),transparent 70%),radial-gradient(28% 24% at 80% 20%,rgba(255,45,149,.3),transparent 70%),radial-gradient(30% 28% at 60% 85%,rgba(124,92,255,.35),transparent 70%);
+  animation:aurora 22s ease-in-out infinite alternate}
+@keyframes aurora{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(4%,-3%) rotate(8deg)}100%{transform:translate(-4%,3%) rotate(-6deg)}}
+.hero{position:relative;height:clamp(300px,52vh,440px);margin:-18px calc(-1*max(4vw,14px)) 8px;overflow:hidden;border-bottom:1px solid rgba(130,150,255,.14)}
+@media(min-width:860px){.hero{margin-left:0;margin-right:0;border-radius:28px;border:1px solid rgba(130,150,255,.18);margin-top:0}}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .hz{position:absolute;left:0;right:0;bottom:0;padding:0 max(4vw,18px) 22px;background:linear-gradient(180deg,transparent,rgba(6,10,31,.85) 55%)}
+.hero .hello{margin:0}
+.hero .hello h2{font-size:clamp(32px,8.5vw,54px);line-height:1.02;font-weight:800;background:linear-gradient(90deg,#fff,#22d3ee,#7c5cff,#ff2d95,#ff8a1f,#fff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:flow 8s linear infinite;filter:drop-shadow(0 4px 24px rgba(124,92,255,.45))}
+@keyframes flow{to{background-position:300% 0}}
+.hero .hello h2::after{display:none}
+.hero .hello p{color:#c9d2ff;font-size:15px;max-width:520px}
+.qa{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.qa button{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);backdrop-filter:blur(10px);color:#fff;border-radius:999px;padding:9px 14px;min-height:42px;font-weight:700;font-size:14px;transition:transform .15s,box-shadow .2s}
+.qa button:first-child{background:linear-gradient(120deg,#22d3ee,#7c5cff,#ff2d95);border-color:transparent;box-shadow:0 0 24px -4px rgba(255,45,149,.8)}
+.qa button:hover{transform:translateY(-2px);box-shadow:0 0 22px -4px rgba(34,211,238,.9)}
+.live{position:absolute;top:14px;right:max(4vw,16px);display:flex;align-items:center;gap:7px;font-size:12px;font-weight:700;color:#bff4ff;background:rgba(6,10,31,.5);border:1px solid rgba(34,211,238,.35);border-radius:999px;padding:6px 11px;backdrop-filter:blur(8px)}
+.live i{width:8px;height:8px;border-radius:50%;background:#22d3ee;box-shadow:0 0 10px #22d3ee;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25;transform:scale(.7)}}
+/* dönen neon çerçeveli kartlar */
+.tile{border:1.5px solid transparent!important;background:linear-gradient(rgba(14,20,54,.92),rgba(14,20,54,.92)) padding-box,conic-gradient(from var(--a),rgba(130,150,255,.12),rgba(130,150,255,.12)) border-box!important}
+.tile.hot{background:linear-gradient(rgba(14,20,54,.92),rgba(14,20,54,.92)) padding-box,conic-gradient(from var(--a),#22d3ee,#7c5cff,#ff2d95,#ff8a1f,#22d3ee) border-box!important;animation:spin 6s linear infinite}
+.tile:hover{background:linear-gradient(rgba(16,24,64,.92),rgba(16,24,64,.92)) padding-box,conic-gradient(from var(--a),#22d3ee,#7c5cff,#ff2d95,#ff8a1f,#22d3ee) border-box!important;animation:spin 2.5s linear infinite}
+@keyframes spin{to{--a:360deg}}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.14) 50%,transparent 65%);transform:translateX(-120%);transition:transform .7s;pointer-events:none}
+.tile:hover::after{transform:translateX(120%)}
+.tile .ico{transition:transform .3s}.tile:hover .ico{transform:scale(1.12) rotate(-6deg)}
+.grid{counter-reset:t}
+.tile b{font-size:17.5px}
+/* havada duran alt menü */
+.nav{left:50%;right:auto;bottom:12px;transform:translateX(-50%);width:min(440px,calc(100% - 24px));border-radius:22px;border:1px solid rgba(130,150,255,.25)!important;box-shadow:0 10px 40px -10px rgba(0,0,0,.8),0 0 30px -10px rgba(124,92,255,.6);padding:6px 8px}
+body{padding-bottom:100px}
+.nav button[aria-current=page]{background:rgba(34,211,238,.1)}
+@media (prefers-reduced-motion:reduce){body::after,.hero .hello h2,.tile,.live i{animation:none!important}}
+</style>
+<script>
+{
+const host=document.getElementById('v-araclar');const hello=host&&host.querySelector('.hello');
+if(host&&hello){
+  const hero=document.createElement('div');hero.className='hero';
+  hero.innerHTML='<canvas aria-hidden="true"></canvas><div class="live"><i></i>AI çevrimiçi</div><div class="hz"></div>';
+  host.prepend(hero);const hz=hero.querySelector('.hz');hz.appendChild(hello);
+  const qa=document.createElement('div');qa.className='qa';
+  qa.innerHTML='<button data-go="t-film">🎬 Fotoğraftan reklam filmi</button><button data-go="t-meta">📣 Meta kampanya</button><button data-go="t-kurgu">✂️ Video düzenle</button>';
+  hz.appendChild(qa);
+  const cv=hero.querySelector('canvas'),g=cv.getContext('2d');let W=0,H=0,dpr=1,mx=-1e4,my=-1e4,run=true;
+  const COL=['#22d3ee','#7c5cff','#ff2d95','#ff8a1f','#3b82f6'];
+  const P=[];const N=matchMedia('(max-width:600px)').matches?90:150;
+  function size(){dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;g.setTransform(dpr,0,0,dpr,0,0)}
+  function spawn(p,init){const a=Math.random()*Math.PI*2,r=Math.max(W,H)*(init?Math.random()*.7+.2:.75);p.x=W*.5+Math.cos(a)*r;p.y=H*.36+Math.sin(a)*r;p.s=2+Math.random()*5;p.c=COL[Math.random()*COL.length|0];p.v=.25+Math.random()*.9;p.t=Math.random()*6;return p}
+  size();for(let i=0;i<N;i++)P.push(spawn({},true));
+  addEventListener('resize',size);
+  hero.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});
+  hero.addEventListener('pointerleave',()=>{mx=my=-1e4});
+  const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let t0=performance.now();
+  function frame(now){const t=(now-t0)/1000;const cx=W*.5,cy=H*(W<600?.33:.4),R=Math.min(W,H)*(W<600?.18:.2);
+    g.clearRect(0,0,W,H);
+    // perspektif ızgara zemin
+    g.save();g.strokeStyle='rgba(124,92,255,.22)';g.lineWidth=1;const hz=H*.62;
+    for(let i=-14;i<=14;i++){g.beginPath();g.moveTo(cx+i*18,hz);g.lineTo(cx+i*W*.12,H+40);g.stroke()}
+    for(let k=0;k<9;k++){const y=hz+Math.pow((k+(t*.6%1))/9,2.2)*(H-hz+40);g.globalAlpha=Math.min(1,(y-hz)/60);g.beginPath();g.moveTo(0,y);g.lineTo(W,y);g.stroke()}
+    g.restore();
+    // ışık hüzmesi
+    const gl=g.createRadialGradient(cx,cy,R*.2,cx,cy,R*3.2);gl.addColorStop(0,'rgba(124,92,255,.45)');gl.addColorStop(.4,'rgba(34,211,238,.12)');gl.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=gl;g.fillRect(0,0,W,H);
+    // pikseller merceğe akıyor
+    for(const p of P){const dx=cx-p.x,dy=cy-p.y,d=Math.hypot(dx,dy)||1;const sw=.9/(d/120+1);
+      p.x+=dx/d*p.v*1.2-dy/d*p.v*2.2*sw;p.y+=dy/d*p.v*1.2+dx/d*p.v*2.2*sw;
+      const ex=p.x-mx,ey=p.y-my,ed=Math.hypot(ex,ey);if(ed<110){p.x+=ex/ed*(110-ed)*.12;p.y+=ey/ed*(110-ed)*.12}
+      if(d<R*.55)spawn(p,false);
+      const a=Math.min(1,d/(R*2))*(.55+.45*Math.sin(t*3+p.t));g.globalAlpha=a;g.fillStyle=p.c;g.shadowColor=p.c;g.shadowBlur=10;g.fillRect(p.x-p.s/2,p.y-p.s/2,p.s,p.s)}
+    g.globalAlpha=1;g.shadowBlur=0;
+    // mercek halkaları
+    const rings=[[R*1.25,3,['#22d3ee','#7c5cff'],.5],[R*1.02,6,['#ff2d95','#ff8a1f'],-.8],[R*.8,2,['#7c5cff','#22d3ee'],1.2]];
+    for(const [r,w,c,sp] of rings){g.save();g.translate(cx,cy);g.rotate(t*sp);const lg=g.createLinearGradient(-r,0,r,0);lg.addColorStop(0,c[0]);lg.addColorStop(1,c[1]);
+      g.strokeStyle=lg;g.lineWidth=w;g.shadowColor=c[0];g.shadowBlur=18;g.beginPath();g.arc(0,0,r,0,Math.PI*1.55);g.stroke();
+      g.lineWidth=w*.6;g.beginPath();g.arc(0,0,r,Math.PI*1.68,Math.PI*1.9);g.stroke();g.restore()}
+    // mercek camı
+    const lens=g.createRadialGradient(cx-R*.25,cy-R*.3,R*.05,cx,cy,R*.72);lens.addColorStop(0,'rgba(160,230,255,.95)');lens.addColorStop(.25,'rgba(80,120,255,.75)');lens.addColorStop(.65,'rgba(40,20,110,.95)');lens.addColorStop(1,'rgba(10,8,40,1)');
+    g.fillStyle=lens;g.beginPath();g.arc(cx,cy,R*.68,0,Math.PI*2);g.fill();
+    g.fillStyle='rgba(255,255,255,.55)';g.beginPath();g.ellipse(cx-R*.22,cy-R*.28,R*.16,R*.09,-.6,0,Math.PI*2);g.fill();
+    g.fillStyle='rgba(255,45,149,.35)';g.beginPath();g.arc(cx+R*.18,cy+R*.2,R*.1+Math.sin(t*2)*R*.02,0,Math.PI*2);g.fill();
+    if(run&&!still)requestAnimationFrame(frame)}
+  const vis=()=>{const on=!host.hidden&&!document.hidden;if(on&&!run){run=true;requestAnimationFrame(frame)}else if(!on)run=false};
+  new MutationObserver(vis).observe(host,{attributes:true,attributeFilter:['hidden']});document.addEventListener('visibilitychange',vis);
+  run=false;vis();if(still){run=false;requestAnimationFrame(frame)}
+}
 }
 </script>
 </body>
